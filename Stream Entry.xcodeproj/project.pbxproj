@@ -6,14 +6,91 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DCD0C5712F4837F7009D3F36 /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DCD0C5702F4837F7009D3F36 /* ReplayKit.framework */; };
+		DCD0C57B2F4837F7009D3F36 /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DCD0C5702F4837F7009D3F36 /* ReplayKit.framework */; };
+		DCD0C57D2F4837F7009D3F36 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DCD0C57C2F4837F7009D3F36 /* UIKit.framework */; };
+		DCD0C5842F4837F7009D3F36 /* StreamEntryBroadcastSetupUI.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DCD0C57A2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DCD0C5872F4837F7009D3F36 /* StreamEntryBroadcast.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DCD0C56E2F4837F7009D3F36 /* StreamEntryBroadcast.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DCD0C5822F4837F7009D3F36 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DCD0C5502F483605009D3F36 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DCD0C5792F4837F7009D3F36;
+			remoteInfo = StreamEntryBroadcastSetupUI;
+		};
+		DCD0C5852F4837F7009D3F36 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DCD0C5502F483605009D3F36 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DCD0C56D2F4837F7009D3F36;
+			remoteInfo = StreamEntryBroadcast;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DCD0C5902F4837F7009D3F36 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DCD0C5842F4837F7009D3F36 /* StreamEntryBroadcastSetupUI.appex in Embed Foundation Extensions */,
+				DCD0C5872F4837F7009D3F36 /* StreamEntryBroadcast.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		DCD0C5582F483605009D3F36 /* Stream Entry.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Stream Entry.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCD0C56E2F4837F7009D3F36 /* StreamEntryBroadcast.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StreamEntryBroadcast.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCD0C5702F4837F7009D3F36 /* ReplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReplayKit.framework; path = System/Library/Frameworks/ReplayKit.framework; sourceTree = SDKROOT; };
+		DCD0C57A2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StreamEntryBroadcastSetupUI.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCD0C57C2F4837F7009D3F36 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DCD0C5882F4837F7009D3F36 /* Exceptions for "StreamEntryBroadcast" folder in "StreamEntryBroadcast" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DCD0C56D2F4837F7009D3F36 /* StreamEntryBroadcast */;
+		};
+		DCD0C58C2F4837F7009D3F36 /* Exceptions for "StreamEntryBroadcastSetupUI" folder in "StreamEntryBroadcastSetupUI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DCD0C5792F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		DCD0C55A2F483605009D3F36 /* Stream Entry */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Stream Entry";
+			sourceTree = "<group>";
+		};
+		DCD0C5722F4837F7009D3F36 /* StreamEntryBroadcast */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DCD0C5882F4837F7009D3F36 /* Exceptions for "StreamEntryBroadcast" folder in "StreamEntryBroadcast" target */,
+			);
+			path = StreamEntryBroadcast;
+			sourceTree = "<group>";
+		};
+		DCD0C57E2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DCD0C58C2F4837F7009D3F36 /* Exceptions for "StreamEntryBroadcastSetupUI" folder in "StreamEntryBroadcastSetupUI" target */,
+			);
+			path = StreamEntryBroadcastSetupUI;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +103,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DCD0C56B2F4837F7009D3F36 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DCD0C5712F4837F7009D3F36 /* ReplayKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCD0C5772F4837F7009D3F36 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DCD0C57B2F4837F7009D3F36 /* ReplayKit.framework in Frameworks */,
+				DCD0C57D2F4837F7009D3F36 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +127,9 @@
 			isa = PBXGroup;
 			children = (
 				DCD0C55A2F483605009D3F36 /* Stream Entry */,
+				DCD0C5722F4837F7009D3F36 /* StreamEntryBroadcast */,
+				DCD0C57E2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */,
+				DCD0C56F2F4837F7009D3F36 /* Frameworks */,
 				DCD0C5592F483605009D3F36 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +138,19 @@
 			isa = PBXGroup;
 			children = (
 				DCD0C5582F483605009D3F36 /* Stream Entry.app */,
+				DCD0C56E2F4837F7009D3F36 /* StreamEntryBroadcast.appex */,
+				DCD0C57A2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		DCD0C56F2F4837F7009D3F36 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DCD0C5702F4837F7009D3F36 /* ReplayKit.framework */,
+				DCD0C57C2F4837F7009D3F36 /* UIKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,20 +163,71 @@
 				DCD0C5542F483605009D3F36 /* Sources */,
 				DCD0C5552F483605009D3F36 /* Frameworks */,
 				DCD0C5562F483605009D3F36 /* Resources */,
+				DCD0C5902F4837F7009D3F36 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				DCD0C5832F4837F7009D3F36 /* PBXTargetDependency */,
+				DCD0C5862F4837F7009D3F36 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				DCD0C55A2F483605009D3F36 /* Stream Entry */,
 			);
 			name = "Stream Entry";
 			packageProductDependencies = (
+				AA000001AAAAAAAA00000001 /* HaishinKit */,
+				AA000002AAAAAAAA00000002 /* RTMPHaishinKit */,
 			);
 			productName = "Stream Entry";
 			productReference = DCD0C5582F483605009D3F36 /* Stream Entry.app */;
 			productType = "com.apple.product-type.application";
+		};
+		DCD0C56D2F4837F7009D3F36 /* StreamEntryBroadcast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCD0C5892F4837F7009D3F36 /* Build configuration list for PBXNativeTarget "StreamEntryBroadcast" */;
+			buildPhases = (
+				DCD0C56A2F4837F7009D3F36 /* Sources */,
+				DCD0C56B2F4837F7009D3F36 /* Frameworks */,
+				DCD0C56C2F4837F7009D3F36 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DCD0C5722F4837F7009D3F36 /* StreamEntryBroadcast */,
+			);
+			name = StreamEntryBroadcast;
+			packageProductDependencies = (
+				AA000003AAAAAAAA00000003 /* HaishinKit */,
+				AA000004AAAAAAAA00000004 /* RTMPHaishinKit */,
+			);
+			productName = StreamEntryBroadcast;
+			productReference = DCD0C56E2F4837F7009D3F36 /* StreamEntryBroadcast.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DCD0C5792F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCD0C58D2F4837F7009D3F36 /* Build configuration list for PBXNativeTarget "StreamEntryBroadcastSetupUI" */;
+			buildPhases = (
+				DCD0C5762F4837F7009D3F36 /* Sources */,
+				DCD0C5772F4837F7009D3F36 /* Frameworks */,
+				DCD0C5782F4837F7009D3F36 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DCD0C57E2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */,
+			);
+			name = StreamEntryBroadcastSetupUI;
+			packageProductDependencies = (
+			);
+			productName = StreamEntryBroadcastSetupUI;
+			productReference = DCD0C57A2F4837F7009D3F36 /* StreamEntryBroadcastSetupUI.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +242,12 @@
 					DCD0C5572F483605009D3F36 = {
 						CreatedOnToolsVersion = 26.2;
 					};
+					DCD0C56D2F4837F7009D3F36 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					DCD0C5792F4837F7009D3F36 = {
+						CreatedOnToolsVersion = 26.2;
+					};
 				};
 			};
 			buildConfigurationList = DCD0C5532F483605009D3F36 /* Build configuration list for PBXProject "Stream Entry" */;
@@ -94,18 +259,37 @@
 			);
 			mainGroup = DCD0C54F2F483605009D3F36;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AA000005AAAAAAAA00000005 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DCD0C5592F483605009D3F36 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				DCD0C5572F483605009D3F36 /* Stream Entry */,
+				DCD0C56D2F4837F7009D3F36 /* StreamEntryBroadcast */,
+				DCD0C5792F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		DCD0C5562F483605009D3F36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCD0C56C2F4837F7009D3F36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCD0C5782F4837F7009D3F36 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +306,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DCD0C56A2F4837F7009D3F36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCD0C5762F4837F7009D3F36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DCD0C5832F4837F7009D3F36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DCD0C5792F4837F7009D3F36 /* StreamEntryBroadcastSetupUI */;
+			targetProxy = DCD0C5822F4837F7009D3F36 /* PBXContainerItemProxy */;
+		};
+		DCD0C5862F4837F7009D3F36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DCD0C56D2F4837F7009D3F36 /* StreamEntryBroadcast */;
+			targetProxy = DCD0C5852F4837F7009D3F36 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		DCD0C5612F483606009D3F36 /* Debug */ = {
@@ -251,11 +462,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Stream Entry/Stream Entry.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Y2V76WXBUQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Stream Entry needs camera access for live streaming";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Stream Entry needs microphone access for live audio";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,11 +497,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Stream Entry/Stream Entry.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Y2V76WXBUQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Stream Entry needs camera access for live streaming";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Stream Entry needs microphone access for live audio";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -303,6 +520,120 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DCD0C58A2F4837F7009D3F36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StreamEntryBroadcast/StreamEntryBroadcast.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y2V76WXBUQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StreamEntryBroadcast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StreamEntryBroadcast;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Explore.Stream-Entry.StreamEntryBroadcast";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DCD0C58B2F4837F7009D3F36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StreamEntryBroadcast/StreamEntryBroadcast.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y2V76WXBUQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StreamEntryBroadcast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StreamEntryBroadcast;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Explore.Stream-Entry.StreamEntryBroadcast";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DCD0C58E2F4837F7009D3F36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y2V76WXBUQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StreamEntryBroadcastSetupUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StreamEntryBroadcastSetupUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Explore.Stream-Entry.StreamEntryBroadcastSetupUI";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DCD0C58F2F4837F7009D3F36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y2V76WXBUQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StreamEntryBroadcastSetupUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StreamEntryBroadcastSetupUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Explore.Stream-Entry.StreamEntryBroadcastSetupUI";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -331,7 +662,59 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		DCD0C5892F4837F7009D3F36 /* Build configuration list for PBXNativeTarget "StreamEntryBroadcast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCD0C58A2F4837F7009D3F36 /* Debug */,
+				DCD0C58B2F4837F7009D3F36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCD0C58D2F4837F7009D3F36 /* Build configuration list for PBXNativeTarget "StreamEntryBroadcastSetupUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCD0C58E2F4837F7009D3F36 /* Debug */,
+				DCD0C58F2F4837F7009D3F36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA000005AAAAAAAA00000005 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/shogo4405/HaishinKit.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA000001AAAAAAAA00000001 /* HaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000005AAAAAAAA00000005 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */;
+			productName = HaishinKit;
+		};
+		AA000002AAAAAAAA00000002 /* RTMPHaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000005AAAAAAAA00000005 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */;
+			productName = RTMPHaishinKit;
+		};
+		AA000003AAAAAAAA00000003 /* HaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000005AAAAAAAA00000005 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */;
+			productName = HaishinKit;
+		};
+		AA000004AAAAAAAA00000004 /* RTMPHaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000005AAAAAAAA00000005 /* XCRemoteSwiftPackageReference "HaishinKit.swift" */;
+			productName = RTMPHaishinKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DCD0C5502F483605009D3F36 /* Project object */;
 }
